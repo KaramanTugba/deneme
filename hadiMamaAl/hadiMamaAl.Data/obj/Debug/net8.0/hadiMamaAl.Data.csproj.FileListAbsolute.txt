@@ -1,0 +1,15 @@
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Data\obj\Debug\net8.0\hadiMamaAl.Data.csproj.AssemblyReference.cache
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Data\obj\Debug\net8.0\hadiMamaAl.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Data\obj\Debug\net8.0\hadiMamaAl.Data.AssemblyInfoInputs.cache
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Data\obj\Debug\net8.0\hadiMamaAl.Data.AssemblyInfo.cs
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Data\obj\Debug\net8.0\hadiMamaAl.Data.csproj.CoreCompileInputs.cache
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Data\obj\Debug\net8.0\hadiMamaAl.Data.sourcelink.json
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Data\bin\Debug\net8.0\hadiMamaAl.Data.deps.json
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Data\bin\Debug\net8.0\hadiMamaAl.Data.runtimeconfig.json
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Data\bin\Debug\net8.0\hadiMamaAl.Data.dll
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Data\bin\Debug\net8.0\hadiMamaAl.Data.pdb
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Data\obj\Debug\net8.0\hadiMamaAl.Data.dll
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Data\obj\Debug\net8.0\refint\hadiMamaAl.Data.dll
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Data\obj\Debug\net8.0\hadiMamaAl.Data.pdb
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Data\obj\Debug\net8.0\hadiMamaAl.Data.genruntimeconfig.cache
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Data\obj\Debug\net8.0\ref\hadiMamaAl.Data.dll

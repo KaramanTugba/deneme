@@ -1,0 +1,16 @@
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\bin\Debug\net8.0\hadiMamaAl.Business.deps.json
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\bin\Debug\net8.0\hadiMamaAl.Business.dll
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\bin\Debug\net8.0\hadiMamaAl.Business.pdb
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\obj\Debug\net8.0\hadiMamaAl.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\obj\Debug\net8.0\hadiMamaAl.Business.AssemblyInfoInputs.cache
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\obj\Debug\net8.0\hadiMamaAl.Business.AssemblyInfo.cs
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\obj\Debug\net8.0\hadiMamaAl.Business.csproj.CoreCompileInputs.cache
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\obj\Debug\net8.0\hadiMamaAl.Business.sourcelink.json
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\obj\Debug\net8.0\hadiMamaAl.Business.dll
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\obj\Debug\net8.0\refint\hadiMamaAl.Business.dll
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\obj\Debug\net8.0\hadiMamaAl.Business.pdb
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\obj\Debug\net8.0\ref\hadiMamaAl.Business.dll
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\obj\Debug\net8.0\hadiMamaAl.Business.csproj.AssemblyReference.cache
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\bin\Debug\net8.0\hadiMamaAl.Data.dll
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\bin\Debug\net8.0\hadiMamaAl.Data.pdb
+C:\Users\tgb_k\OneDrive\Masaüstü\hadiMamaAl-v2\hadiMamaAl\hadiMamaAl.Business\obj\Debug\net8.0\hadiMama.3469BE81.Up2Date
